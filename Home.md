@@ -34,6 +34,3 @@ All request for QR Code generation should be made as GET requests.
 |---------|----|-------------|---------------|-----------|
 |ec_level|`char`|`M`|{`L`, `M`, `Q`, `H`}|Error correction level for generated QR. Allows to restore some encoded data if it is partially unreadable. Literals correspond to amount of data which can be restored:<ul><li>`L`: approx. 7%</li><li>`M`: approx. 15%</li><li>`Q`: approx. 25%</li><li>`H`: approx. 30%</li></ul>Higher correction level causes in bigger resulting QR. **If image is embedded in QR, `H` correction level is choosen automatically.** For more information please refer to: [QRcode.com](https://www.qrcode.com/en/about/error_correction.html)|
 |quiet_zone|`int`|4|<0;4>|Default size of margin with background color around generated QR Code. This length is expressed as number of modules of Code. Recommended value is 4, but most readers allow you to read the code with smaller or zero margin. For more information please refer to: [QRcode.com](https://www.qrcode.com/en/howto/code.html).|
-
-
-**Acknowledgement:** The word *QR Code* is registered trademark of [DENSO WAVE INCORPORATED](http://www.denso-wave.com/en/en/) in Japan and other countries.
